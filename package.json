@@ -1,0 +1,8 @@
+{
+  "name": "login-731001-xyz",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "key:rotate:mail": "node scripts/generate-key-shares.js"
+  }
+}
